@@ -5,6 +5,17 @@ import java.util.Scanner;
 public class Actividad11 {
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
+    
     // TODO: lee N valores y calcula la suma.
+    
+    int cantidad = input.nextInt();
+    int suma = 0;
+
+    for (int i = 1; i <= cantidad; i++) {
+        suma += input.nextInt();
+    }
+
+    System.out.println("Suma: " + suma);
+
   }
 }
