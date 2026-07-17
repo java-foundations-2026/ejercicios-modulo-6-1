@@ -5,10 +5,18 @@ import java.util.Scanner;
 public class Actividad15 {
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
-    int a = input.nextInt();
+    /*int a = input.nextInt();
     int b = input.nextInt();
     int c = input.nextInt();
     int d = input.nextInt();
-    System.out.println("Total: " + (a + b + c + d));
+    System.out.println("Total: " + (a + b + c + d));*/
+    
+    int total = 0;
+    for(int i = 0; i < 4; i++) {
+    	System.out.println("Ingresa un número");
+    	int value = input.nextInt();
+    	total += value;    	
+    }
+    System.out.println("Total: " + total);
   }
 }
